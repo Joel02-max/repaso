@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Aplicación de Bienvenida</string>
+
+    <string name="welcome_message">
+        Bienvenido al desarrollo de aplicaciones Android
+    </string>
+
+    <string name="welcome_image_description">
+        Logo de Android
+    </string>
+
+    <string name="spanish">Español</string>
+    <string name="english">Inglés</string>
+
+</resources>
